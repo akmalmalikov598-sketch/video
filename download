@@ -1,6 +1,0 @@
-__pycache__/
-*.pyc
-.env
-.venv/
-*.mp4
-*.srt
